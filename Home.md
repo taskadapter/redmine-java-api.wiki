@@ -1,1 +1,1 @@
-[Redmine Java API Migration Guide](Migration-Guide)
+[[Redmine Java API Migration Guide | Migration Guide]]
