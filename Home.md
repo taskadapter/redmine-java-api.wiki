@@ -1,1 +1,1 @@
-Welcome to the redmine-java-api wiki!
+[Redmine Java API Migration Guide](Migration Guide)
