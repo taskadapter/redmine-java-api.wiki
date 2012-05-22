@@ -1,4 +1,13 @@
-Migration from 1.9.1 to 1.10.0
+From 1.10.0 to 1.11.0
 
-* replace AuthenticationException with RedmineSecurityException or its subclasses RedmineAuthenticationException, NotAuthorizedException
+* Replace "com.googlecode" Maven group Id with "com.taskadapter" in your Maven pom.xml file (if you use Maven to get Redmine Java API dependency). 
+```     
+    <dependency>
+         <groupId>com.taskadapter</groupId>
+         <artifactId>redmine-java-api</artifactId>
+         <version>1.11.0</version>
+     </dependency>
+```
+From 1.9.1 to 1.10.0
 
+* Replace AuthenticationException with RedmineSecurityException or its subclasses RedmineAuthenticationException, NotAuthorizedException
