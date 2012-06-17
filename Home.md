@@ -1,5 +1,5 @@
 [[Quick Start | Quick-Start]]
 
-[[Redmine Java API Migration Guide | Migration Guide]]
+[[Redmine Java API Release notes | Release notes]]
 
 [[Redmine versions compatibility | Redmine-versions-compatibility]]
