@@ -1,8 +1,6 @@
 How to use Redmine Java API library to connect to a Redmine / Chiliproject server.
 
 ```
-package com.taskadapter.redmineapi.sample;
-
 import java.util.List;
 
 import com.taskadapter.redmineapi.bean.Issue;
