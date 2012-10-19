@@ -1,5 +1,8 @@
 Release notes.
 
+# Version 1.15
+* No new functionality. Support for newer JSon library. See https://github.com/taskadapter/redmine-java-api/issues/47 for details.
+
 # Version 1.14
 * Support for invalid SSL certificates. Before this, the API would refuse to work with servers using self-signed certificates (which seems to be the absolute majority of all the SSL certificates in the world).
 
