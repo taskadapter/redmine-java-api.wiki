@@ -3,7 +3,7 @@ Release notes.
 # Version 1.16
 
 New Features:
-* #53 , #36 add users To groups (Redmine 2.1.0+)
+* Issue #53 , #36 add users To groups (Redmine 2.1.0+)
 
 Bugs fixed:
 * #64 Wrong attribute name in time entry serialization: "comment" instead of "comments"
