@@ -1,5 +1,18 @@
 Release notes.
 
+# Version 1.16
+
+New Features:
+* #53 , #36 add users To groups (Redmine 2.1.0+)
+
+Bugs fixed:
+* #64 Wrong attribute name in time entry serialization: "comment" instead of "comments"
+* #54 JSONBuilder does not write all the values of a custom field when the field is a list.
+* #55 testAttachmentUploads test fails with Redmine 2.1.0
+
+Minor improvements:
+* #63 Tracker doesn't implement Identifiable and Serializable
+
 # Version 1.15
 * No new functionality. Support for newer JSon library. See https://github.com/taskadapter/redmine-java-api/issues/47 for details.
 
