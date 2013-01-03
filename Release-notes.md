@@ -1,5 +1,10 @@
 Release notes.
 
+# Version 1.17
+
+New Features:
+* Issue #2 : load priorities list - requires Redmine 2.2.0+
+
 # Version 1.16
 
 New Features:
