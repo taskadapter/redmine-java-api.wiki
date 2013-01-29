@@ -1,5 +1,11 @@
 Release notes.
 
+# Version 1.18
+
+Bug fixed:
+
+* Authentication issue in some cases. https://github.com/taskadapter/redmine-java-api/pull/77
+
 # Version 1.17
 
 New Features:
