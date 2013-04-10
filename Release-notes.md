@@ -1,5 +1,11 @@
 Release notes.
 
+# Version 1.19 (April 9, 2013)
+
+* Support for date format used by Redmine 2.3.
+* Add/Remove operations for Issue Watchers
+* a few other bugfixes. see https://github.com/taskadapter/redmine-java-api/issues?milestone=10
+
 # Version 1.18
 
 Bug fixed:
