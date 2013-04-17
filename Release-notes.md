@@ -1,5 +1,13 @@
 Release notes.
 
+# Version 1.20 (April 17, 2013)
+
+* New feature: Get journal details
+* CRUD operations for user groups
+* javadoc fixed
+
+Tested with Redmine 2.2.0 and 2.3.0
+
 # Version 1.19 (April 9, 2013)
 
 * Support for date format used by Redmine 2.3.
