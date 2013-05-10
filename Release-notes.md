@@ -1,5 +1,10 @@
 Release notes.
 
+# Version 1.21 (May 9, 2013)
+
+* Bug fixed. Issue 88: "limit" parameter is ignored when calling getChildEntries()
+* Build system: switched from Maven to Gradle. Maven's pom.xml file will be eventually deleted.
+
 # Version 1.20 (April 17, 2013)
 
 * New feature: Get journal details
