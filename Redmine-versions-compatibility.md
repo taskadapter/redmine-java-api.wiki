@@ -1,6 +1,6 @@
 Redmine Java API Library Compatibility With Redmine
 
-| API version | Tested with Redmine | Supports Redmine |
+| Java library version | Tested with Redmine | Supports Redmine |
 |:-----------:|:--------------------|:-----------------|
 | 1.6.0       | 1.2.2               | 1.1.0-1.3.0 |
 | 1.6.1       | 1.2.2, 1.3.0        | 1.1.0-1.3.0 |
