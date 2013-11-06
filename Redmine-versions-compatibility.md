@@ -19,3 +19,4 @@ Redmine Java API Library Compatibility With Redmine
 | 1.19      | 2.2.0               | 1.3.0+, 2.0+ | 
 | 1.20      | 2.2.0,2.3.0         | 1.3.0+, 2.0+ | 
 | 1.21      | 2.3.0         | 1.3.0+, 2.0+ | 
+| 1.22      | 2.3.3         | 1.3.0+, 2.0+ (some features require 2.1+)| 
