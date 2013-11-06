@@ -1,5 +1,15 @@
 Release notes.
 
+# Version 1.22 (November 6, 2013)
+
+New features:
+* Issue #102 Users Groups retrieval
+* Issue #99 added field apiKey to the User bean
+* Issue #97 Update due date format in writeVersion
+
+Bug fixed:
+* Issue #95 fixed a bug in equals() in CustomField.java
+
 # Version 1.21 (May 9, 2013)
 
 * Bug fixed. Issue 88: "limit" parameter is ignored when calling getChildEntries()
