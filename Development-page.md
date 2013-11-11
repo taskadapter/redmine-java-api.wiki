@@ -1,0 +1,1 @@
+Continuous Integration server for the project: https://ta-dev.dyndns.biz:8093
