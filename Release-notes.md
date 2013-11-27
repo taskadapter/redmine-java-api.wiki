@@ -1,5 +1,9 @@
 Release notes.
 
+# Version 1.23 (November 27, 2013)
+
+* Issue #105 change equals() method to use id only (all bean classes: User, Version, ...)
+
 # Version 1.22 (November 6, 2013)
 
 New features:
