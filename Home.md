@@ -5,3 +5,4 @@
 [[Redmine versions compatibility | Redmine-versions-compatibility]]
 
 [[Development page | Development-page]]
+[[Release process | Release process]]
