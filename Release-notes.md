@@ -1,5 +1,10 @@
 Release notes.
 
+# Version 1.24 (June 20, 2014)
+
+* Issue #131 Support custom fields for Version objects.
+* Issue #100 Support custom fields for Project objects.
+
 # Version 1.23 (November 27, 2013)
 
 * Issue #105 change equals() method to use id only (all bean classes: User, Version, ...)
