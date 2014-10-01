@@ -1,5 +1,14 @@
 Release notes.
 
+# Version 1.25 (August 10, 2014)
+
+* Issue 140. Rest_Versions add parameter "sharing"  
+* Issue 134. support transport injection (custom SSLSocketFactory, evictor, etc)  
+* Issue 139, Issue 132. added property is_public to the project bean  
+* Issue 135, Issue 136. Support for own SSLSocketFactory
+* Issue 134, Issue 132.	Needed a attribute to create a project with non public access  enhancement
+* Issue 60. Provide a way to set HTTP Credentials  enhancement
+
 # Version 1.24 (June 20, 2014)
 
 * Issue #131 Support custom fields for Version objects.
