@@ -1,5 +1,17 @@
 Release notes.
 
+# Version 2.0.0 (August 10, 2014)
+
+* Back to proper Semantic versioning for the library (http://semver.org/)
+* Significant refactoring to split RedmineManager class into many smaller *managers.
+* Many deprecated methods are removed, mostly in RedmineManager class.
+* Issue 149. hide internal implementation details in User, Issue and other beans. make IDs immutable.
+
+* Issue 90. add watchers to issue during issue serialization.
+* Issue 146. Wiki support (read pages only, no create/update).
+* Issue 142. adding auth_source_id support.
+* Issue 46. Add attachments to issues.
+
 # Version 1.25 (August 10, 2014)
 
 * Issue 140. Rest_Versions add parameter "sharing"  
