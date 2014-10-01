@@ -21,4 +21,4 @@ Redmine Java API Library Compatibility With Redmine
 | 1.21      | 2.3.0         | 1.3.0+, 2.0+ | 
 | 1.22      | 2.3.3         | 1.3.0+, 2.0+ (some features require 2.1+)| 
 | 1.23      | 2.3.3         | 1.3.0+, 2.0+ (some features require 2.1+ and 2.3+) | 
-| 1.26-SNAPSHOT | 2.5.2 | 1.3.0+, 2.0+ (some features require 2.1+ and 2.3+) | 
+| 2.0.0     | 2.5.2 | 1.3.0+, 2.0+ (some features require 2.1+ , 2.3+ or 2.6.0+ - see Javadoc) | 
