@@ -1,6 +1,6 @@
 Release notes.
 
-# Version 2.0.0 (August 10, 2014)
+# Version 2.0.0 (September 30, 2014)
 
 * Back to proper Semantic versioning for the library (http://semver.org/)
 * Significant refactoring to split RedmineManager class into many smaller *managers.
