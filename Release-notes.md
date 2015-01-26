@@ -1,5 +1,14 @@
 Release notes.
 
+# Version 2.1.0 (January 25, 2015)
+
+* Feature #120. Support "on behalf of user" operations  
+* Feature #124. Allow lock user (support user status field)
+* Feature #165. Implement retrieving custom field definitions  
+* Feature #169. added new method: create issues using project database ID 
+* Issue #174. Workaround for bug in Redmine 2.6.0 (it returns invalid structure for empty custom field)
+* Bug #164. Fix setting project on existing issue  
+
 # Version 2.0.0 (September 30, 2014)
 
 * Back to proper Semantic versioning for the library (http://semver.org/)
