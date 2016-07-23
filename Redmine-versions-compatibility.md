@@ -1,6 +1,9 @@
 Redmine Java API Library Compatibility With Redmine
 
-| Java library version | Tested with Redmine | Supports Redmine |
+This file is not maintained anymore. Recent (year 2015+) Redmine versions more or less maintain backward compatibility for REST APIs. New methods in this library that require some minimum Redmine version are usually marked like "@since Redmine 3.0.0". If the method is not marked, you can assume it will work with any Redmine version released in the past few years.
+Here is the old compatibility table:
+
+| Library version | Tested with Redmine | Supports Redmine |
 |:-----------:|:--------------------|:-----------------|
 | 1.6.0       | 1.2.2               | 1.1.0-1.3.0 |
 | 1.6.1       | 1.2.2, 1.3.0        | 1.1.0-1.3.0 |
