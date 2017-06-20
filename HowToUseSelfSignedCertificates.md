@@ -7,4 +7,4 @@ or
 
 `RedmineManagerFactory.createWithUserAuth(String uri, String login, String password, HttpClient httpClient)`
 
-To create a HttpClient you need to do....
+To create a HttpClient you need to do.... more to go https://github.com/taskadapter/redmine-java-api/issues/292
